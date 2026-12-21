@@ -8,11 +8,12 @@ title: "About"
 
 I am  an ELLIS PhD student, co-supervised by [Prof. Dr. Bernt Schiele](https://www.mpi-inf.mpg.de/departments/computer-vision-and-machine-learning/people/bernt-schiele) from the [Max Planck Institute for Informatics](https://www.mpi-inf.mpg.de/home) and [Dr. Federico Tombari](https://federicotombari.github.io) from Google Zurich.
 
-Previously, I was a Student Researcher at Google Zurich between September 2025 and May 2026, working in [Dr. Federico Tombari](https://federicotombari.github.io)'s team under the supervision of [Dr. Ferjad Naeem](https://ferjad.github.io) on elastic inference with LVLMs. 
+Previously, I was a Student Researcher at Google Zurich between September 2025 and May 2026, working in [Dr. Federico Tombari](https://federicotombari.github.io)'s team under the supervision of [Dr. Ferjad Naeem](https://ferjad.github.io) and [Dr. Alessio Tonioni](https://alessiotonioni.github.io) on elastic inference with LVLMs. 
 
 I obtained my BS in Computer Engineering from Middle East Technical University where I was advised by [Prof. Dr. Sinan Kalkan](https://scholar.google.com/citations?user=yiAWeIAAAAAJ&hl=en). I was also lucky enough to be an intern at Five AI (Bosch) Oxford Applied Research Center under the supervision of [Dr. Kemal Oksuz](https://scholar.google.com/citations?user=nWHRjrkAAAAJ) and [Dr. Puneet K. Dokania](https://puneetkdokania.github.io/), at the [University of Cambridge, Affective Intelligence and Robotics Lab](https://cambridge-afar.github.io) under the supervision of [Prof. Hatice Gunes](https://www.cl.cam.ac.uk/~hg410/) and also at the [METU Image Lab](https://image.ceng.metu.edu.tr/members.html) under the supervision of [Prof. Dr. Sinan Kalkan](https://scholar.google.com/citations?user=yiAWeIAAAAAJ&hl=en) and [Prof. Emre Akbas](https://user.ceng.metu.edu.tr/~emre/). 
 
-Previously, I worked broadly on robustness, reliability and fairness of machine learning models. Nowadays, I am interested in foundation models, with a special focus on efficient and elastic vision-language modeling for building generalist models capable of operating under different resource constraints.
+
+Nowadays, I am interested in foundation models, with a special focus on (i) efficient and elastic vision-language modeling for building generalist models capable of operating under different resource constraints and (ii) open and scalable data recipes for pre-/post-training effective foundation models.
 
 
 ## Experience
@@ -78,7 +79,7 @@ Previously, I worked broadly on robustness, reliability and fairness of machine 
 
 ## Selected Publications
 
-- **Selim Kuzucu**, Alessio Tonioni, Vasile Lup, Bernt Schiele, Federico Tombari, M. Ferjad Naeem. *PARCEL: Pool-Anchored Resampling with Conditioned Elastic Queries for Efficient Vision-Language Understanding*. _preprint_. [arXiv](https://arxiv.org/abs/2605.30126), [Project Page](https://parcel-elastic-inference.github.io).
+- **Selim Kuzucu**, Alessio Tonioni, Vasile Lup, Bernt Schiele, Federico Tombari, M. Ferjad Naeem. *PARCEL: Pool-Anchored Resampling with Conditioned Elastic Queries for Efficient Vision-Language Understanding*. Published in **ICLR 2027**. [arXiv](https://arxiv.org/abs/2605.30126), [Project Page](https://parcel-elastic-inference.github.io).
 
 -  Matteo Farina*, Vishaal Udandarao*, Thao Nguyen*, **Selim Kuzucu**, et al., *DataComp-VLM: Improved open datasets for Vision-Language Models*. Published in **NeurIPS 2026 E&D Track**. [arXiv](https://arxiv.org/abs/2606.28551), [Project Page](https://www.datacomp.ai/dcvlm/index.html#home).
 
